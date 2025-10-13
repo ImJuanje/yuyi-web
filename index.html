@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios premium de corte de jamón y catálogo de vinos seleccionados">
+    <title>Maestro Cortador de Jamón | Servicios Premium y Vinos</title>
+    <link rel="stylesheet" href="css/style1.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="#inicio" class="logo">
+                    <span class="logo-text">MaestroJamón</span>
+                </a>
+                
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" >
+                    <li class="nav-item">
+                        <a href="#inicio" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#servicios" class="nav-link">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#vinos" class="nav-link">Vinos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#sobre-mi" class="nav-link">Sobre Mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contacto" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Maestría en el Arte del Corte</h1>
+            <p class="hero-subtitle">Servicios premium de corte de jamón y selección de vinos excepcionales para los paladares más exigentes</p>
+            <div class="hero-buttons">
+                <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
+                <a href="#vinos" class="btn btn-secondary">Explorar Vinos</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="section servicios">
+        <div class="container">
+            <h2 class="section-title">Servicios de Corte</h2>
+            <p class="section-subtitle">Experiencia y tradición en cada corte</p>
+            
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">🥩</div>
+                    <h3>Corte para Eventos</h3>
+                    <p>Servicio de corte en vivo para bodas, eventos corporativos y celebraciones especiales.</p>
+                    <ul class="servicio-list">
+                        <li>Jamón Ibérico de Bellota</li>
+                        <li>Jamón Serrano</li>
+                        <li>Embutidos seleccionados</li>
+                    </ul>
+                </div>
+                
+                <div class="servicio-card">
+                    <div class="servicio-icon">🍷</div>
+                    <h3>Catas y Maridajes</h3>
+                    <p>Experiencias gastronómicas únicas combinando los mejores jamones con vinos seleccionados.</p>
+                    <ul class="servicio-list">
+                        <li>Maridaje personalizado</li>
+                        <li>Catas guiadas</li>
+                        <li>Showcooking</li>
+                    </ul>
+                </div>
+                
+                <div class="servicio-card">
+                    <div class="servicio-icon">🏪</div>
+                    <h3>Asesoramiento Profesional</h3>
+                    <p>Consultoría para restaurantes y establecimientos hoteleros en selección y corte de jamón.</p>
+                    <ul class="servicio-list">
+                        <li>Selección de producto</li>
+                        <li>Técnicas de corte</li>
+                        <li>Conservación óptima</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Vinos Section -->
+    <section id="vinos" class="section vinos">
+        <div class="container">
+            <h2 class="section-title">Catálogo de Vinos</h2>
+            <p class="section-subtitle">Selección cuidadosa para el mejor maridaje</p>
+            
+            <div class="filtros">
+                <button class="filtro-btn active" data-filter="todos">Todos</button>
+                <button class="filtro-btn" data-filter="tinto">Tinto</button>
+                <button class="filtro-btn" data-filter="blanco">Blanco</button>
+                <button class="filtro-btn" data-filter="espumoso">Espumoso</button>
+            </div>
+            
+            <div class="vinos-grid">
+                <!-- Vino 1 -->
+                <div class="vino-card" data-categoria="tinto">
+                    <div class="vino-img">
+                        <span class="vino-badge">⭐ Premium</span>
+                    </div>
+                    <div class="vino-info">
+                        <h3>Vega Sicilia Único</h3>
+                        <p class="vino-bodega">Ribera del Duero</p>
+                        <p class="vino-desc">Tinto complejo con notas de fruta negra y especias</p>
+                        <div class="vino-precio">€185</div>
+                    </div>
+                </div>
+                
+                <!-- Vino 2 -->
+                <div class="vino-card" data-categoria="tinto">
+                    <div class="vino-img">
+                        <span class="vino-badge">Recomendado</span>
+                    </div>
+                    <div class="vino-info">
+                        <h3>Marqués de Riscal</h3>
+                        <p class="vino-bodega">Rioja</p>
+                        <p class="vino-desc">Elegante con aromas a vainilla y frutos rojos</p>
+                        <div class="vino-precio">€45</div>
+                    </div>
+                </div>
+                
+                <!-- Vino 3 -->
+                <div class="vino-card" data-categoria="blanco">
+                    <div class="vino-img">
+                        <span class="vino-badge">Nuevo</span>
+                    </div>
+                    <div class="vino-info">
+                        <h3>Albariño Pazo de Señorans</h3>
+                        <p class="vino-bodega">Rías Baixas</p>
+                        <p class="vino-desc">Fresco y aromático con notas cítricas</p>
+                        <div class="vino-precio">€28</div>
+                    </div>
+                </div>
+                
+                <!-- Vino 4 -->
+                <div class="vino-card" data-categoria="espumoso">
+                    <div class="vino-img">
+                        <span class="vino-badge">Clásico</span>
+                    </div>
+                    <div class="vino-info">
+                        <h3>Cava Gramona</h3>
+                        <p class="vino-bodega">Penedés</p>
+                        <p class="vino-desc">Espumoso elegante con burbuja fina y persistente</p>
+                        <div class="vino-precio">€32</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí Section -->
+    <section id="sobre-mi" class="section sobre-mi">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2 class="section-title">Sobre Mí</h2>
+                    <p>Con más de 15 años de experiencia en el arte del corte de jamón, he tenido el privilegio de servir en los eventos más exclusivos y asesorar a los mejores establecimientos gastronómicos.</p>
+                    
+                    <div class="experiencia">
+                        <div class="exp-item">
+                            <span class="exp-number">15+</span>
+                            <span class="exp-text">Años de Experiencia</span>
+                        </div>
+                        <div class="exp-item">
+                            <span class="exp-number">500+</span>
+                            <span class="exp-text">Eventos Realizados</span>
+                        </div>
+                        <div class="exp-item">
+                            <span class="exp-number">50+</span>
+                            <span class="exp-text">Restaurantes Asesorados</span>
+                        </div>
+                    </div>
+                    
+                    <p>Mi pasión por la tradición y la excelencia me ha llevado a perfeccionar cada técnica, siempre buscando la armonía perfecta entre el jamón y el vino.</p>
+                </div>
+                
+                <div class="sobre-img">
+                    <div class="img-placeholder">
+                        <span>Imagen del profesional</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="section contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">¿Listo para elevar tu evento o establecimiento?</p>
+            
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="contacto-item">
+                        <div class="contacto-icon">📞</div>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+34 612 345 678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <div class="contacto-icon">📧</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@maestrojamon.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <div class="contacto-icon">📍</div>
+                        <div>
+                            <h3>Ubicación</h3>
+                            <p>Servicio disponible en toda España</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contacto-form">
+                    <div class="form-group">
+                        <input type="text" id="nombre" name="nombre" required>
+                        <label for="nombre">Nombre completo</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" id="telefono" name="telefono">
+                        <label for="telefono">Teléfono</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="servicio" name="servicio" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="evento">Corte para Eventos</option>
+                            <option value="cata">Catas y Maridajes</option>
+                            <option value="asesoramiento">Asesoramiento Profesional</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        <label for="mensaje">Mensaje</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Enviar Consulta</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MaestroJamón</h3>
+                    <p>Servicios premium de corte de jamón y selección de vinos excepcionales.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#vinos">Vinos</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>+34 612 345 678</p>
+                    <p>info@maestrojamon.com</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MaestroJamón. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
