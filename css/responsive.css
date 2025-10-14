@@ -12,6 +12,10 @@
         grid-template-columns: 1fr 1fr;
         gap: 3rem;
     }
+    
+    .sobre-content {
+        gap: 3rem;
+    }
 }
 
 @media (max-width: 768px) {
@@ -74,12 +78,27 @@
     /* Sobre Mí */
     .sobre-content {
         grid-template-columns: 1fr;
-        gap: 3rem;
+        gap: 2rem;
     }
     
-    .experiencia {
+    .sobre-img {
+        order: -1;
+    }
+    
+    .habilidades-grid {
         grid-template-columns: 1fr;
-        gap: 1.5rem;
+    }
+    
+    .foto-overlay {
+        padding: 1.5rem 1rem 1rem;
+    }
+    
+    .exp-years {
+        font-size: 2rem;
+    }
+    
+    .cliente-img-placeholder {
+        height: 400px;
     }
     
     /* Contacto */
@@ -136,8 +155,12 @@
         padding: 1.5rem;
     }
     
-    .img-placeholder {
+    .cliente-img-placeholder {
         height: 300px;
+    }
+    
+    .sobre-text .intro-text {
+        font-size: 1.1rem;
     }
 }
 
